@@ -1,15 +1,15 @@
 
-📊 Análise dos Registros de Estelionato - RJ
+Análise dos Registros de Estelionato - RJ
 
-📌 Objetivo
+Objetivo
 Analisar a evolução dos registros de estelionato no Estado do Rio de Janeiro, identificando padrões mensais, tendências temporais e comportamentos atípicos.
 
-🛠 Tecnologias Utilizadas
+Tecnologias Utilizadas:
 - Python
 - Pandas
 - Matplotlib
 
-📈 Análises Realizadas
+Análises Realizadas:
 - Evolução temporal mês a mês
 - Identificação de tendência
 - Cálculo de média mensal
@@ -17,14 +17,14 @@ Analisar a evolução dos registros de estelionato no Estado do Rio de Janeiro, 
 - Detecção de outliers
 - Construção de painel (dashboard)
 
-📊 Principais Resultados
+Principais Resultados:
 - Tendência crescente ao longo do período analisado
 - Ausência de sazonalidade relevante
 - Concentração de maiores registros nos anos mais recentes
 - Identificação de meses com comportamento atípico
 
 
-📌 Conclusão
+
 A análise dos registros de estelionato no Estado do Rio de Janeiro identificou tendência de crescimento 
 ao longo do período analisado, com intensificação a partir de 2020.
 
@@ -40,11 +40,11 @@ Meses com media mais alta em casos:
 7     32.243383
 8     32.305806
 
-Maior registro:
+Mês/Ano com Maior registro:
 
 1/2024 - 735 casos
 
-Menor registro:
+Mês/Ano com Menor registro:
 
 1/2003 - 0 casos
 
